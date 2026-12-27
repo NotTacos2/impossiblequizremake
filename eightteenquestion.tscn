@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://dp21l6lui56j7"]
+
+[ext_resource type="Script" uid="uid://ctlr7in1veagu" path="res://eightteenquestion.gd" id="1_jug6o"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_iv2h8"]
+
+[node name="Eightteenquestion" type="Control" unique_id=731003724]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jug6o")
+
+[node name="Label" type="Label" parent="." unique_id=1999329970]
+layout_mode = 0
+offset_right = 128.0
+offset_bottom = 118.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "18."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=996868471]
+layout_mode = 0
+offset_left = 237.0
+offset_top = 99.0
+offset_right = 865.0
+offset_bottom = 173.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 47
+text = "How do you kill a werewolf?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=1962093342]
+layout_mode = 0
+offset_left = 936.0
+offset_top = 543.0
+offset_right = 1144.0
+offset_bottom = 638.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 47
+text = "Lives: "
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=917271368]
+layout_mode = 0
+offset_left = 955.0
+offset_top = 134.0
+offset_right = 1071.0
+offset_bottom = 169.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 25
+text = "Incorrect!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_iv2h8")]
+position = Vector2(1016, 225)
+
+[node name="Button" type="Button" parent="." unique_id=2128874000]
+layout_mode = 0
+offset_left = 177.0
+offset_top = 277.0
+offset_right = 407.0
+offset_bottom = 362.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 40
+text = "Shoe Polish"
+
+[node name="Button2" type="Button" parent="." unique_id=2031942001]
+layout_mode = 0
+offset_left = 546.0
+offset_top = 275.0
+offset_right = 850.0
+offset_bottom = 365.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 40
+text = "Gravy Granules"
+
+[node name="Button3" type="Button" parent="." unique_id=1755932271]
+layout_mode = 0
+offset_left = 174.0
+offset_top = 421.0
+offset_right = 404.0
+offset_bottom = 506.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 40
+text = "Black Pudding"
+
+[node name="Button4" type="Button" parent="." unique_id=1550250449]
+layout_mode = 0
+offset_left = 561.0
+offset_top = 419.0
+offset_right = 842.0
+offset_bottom = 504.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 40
+text = "Cillit Bang"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

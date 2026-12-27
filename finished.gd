@@ -3,7 +3,10 @@ extends Control
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	Global.hardcoreunlocked = true
+	$Label4.visible = false
+	if Global.hardcoreunlocked == false:
+		$Label4.visible = true
+		Global.hardcoreunlocked = true
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

@@ -27,7 +27,10 @@ func _process(delta: float) -> void:
 
 
 func _on_button_4_pressed() -> void: # correct
-	get_tree().change_scene_to_file("res://finished.tscn")
+	if Global.diffculty == 1:
+		get_tree().change_scene_to_file("res://seventeenquestion.tscn")
+	else:
+		get_tree().change_scene_to_file("res://finished.tscn")
 
 
 func _on_button_5_pressed() -> void:

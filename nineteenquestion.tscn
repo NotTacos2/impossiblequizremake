@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://c5s1fchx0nass"]
+
+[ext_resource type="Script" uid="uid://byenabkefokjc" path="res://nineteenquestion.gd" id="1_i130i"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_hvqap"]
+
+[node name="Nineteenquestion" type="Control" unique_id=2005253199]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i130i")
+
+[node name="Label" type="Label" parent="." unique_id=13280347]
+layout_mode = 0
+offset_right = 150.0
+offset_bottom = 135.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "???"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=1722876448]
+layout_mode = 0
+offset_left = 907.0
+offset_top = 530.0
+offset_right = 1135.0
+offset_bottom = 632.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "Lives: "
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=986952440]
+layout_mode = 0
+offset_left = 155.0
+offset_top = 119.0
+offset_right = 993.0
+offset_bottom = 161.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 30
+text = "I hope you've been paying attention to question numbers!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=858951574]
+layout_mode = 0
+offset_left = 1010.0
+offset_top = 170.0
+offset_right = 1126.0
+offset_bottom = 205.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 25
+text = "Incorrect!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_hvqap")]
+position = Vector2(1071, 266)
+
+[node name="Button" type="Button" parent="." unique_id=382212194]
+layout_mode = 0
+offset_left = 675.0
+offset_top = 308.0
+offset_right = 929.0
+offset_bottom = 407.0
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 45
+text = "Go to 20"
+
+[node name="Button2" type="Button" parent="." unique_id=304254763]
+layout_mode = 0
+offset_left = 286.0
+offset_top = 306.0
+offset_right = 540.0
+offset_bottom = 405.0
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 45
+text = "Go to 16"
+
+[node name="Button3" type="Button" parent="." unique_id=433321325]
+layout_mode = 0
+offset_left = 277.0
+offset_top = 463.0
+offset_right = 531.0
+offset_bottom = 562.0
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 45
+text = "Go to 21"
+
+[node name="Button4" type="Button" parent="." unique_id=1299373979]
+layout_mode = 0
+offset_left = 673.0
+offset_top = 451.0
+offset_right = 927.0
+offset_bottom = 550.0
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 45
+text = "Go to 18"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

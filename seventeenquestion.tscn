@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://btl8k7ly335ip"]
+
+[ext_resource type="Script" uid="uid://bplr8pn7xbu26" path="res://seventeenquestion.gd" id="1_asoqq"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_5yplc"]
+
+[node name="Seventeenquestion" type="Control" unique_id=1271307592]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_asoqq")
+
+[node name="Label" type="Label" parent="." unique_id=1758569084]
+layout_mode = 0
+offset_right = 129.0
+offset_bottom = 119.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 45
+text = "17."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=474241120]
+layout_mode = 0
+offset_left = 925.0
+offset_top = 554.0
+offset_right = 1147.0
+offset_bottom = 644.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 45
+text = "Lives: "
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=854699893]
+layout_mode = 0
+offset_left = 240.0
+offset_top = 86.0
+offset_right = 814.0
+offset_bottom = 183.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 45
+text = "Save changes to 'untitled'?"
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=1981410966]
+layout_mode = 0
+offset_left = 946.0
+offset_top = 93.0
+offset_right = 1058.0
+offset_bottom = 127.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 24
+text = "Incorrect!"
+vertical_alignment = 1
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_5yplc")]
+position = Vector2(1004, 197)
+
+[node name="Button" type="Button" parent="." unique_id=1127529832]
+layout_mode = 0
+offset_left = 214.0
+offset_top = 285.0
+offset_right = 428.0
+offset_bottom = 374.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 40
+text = "Yes"
+
+[node name="Button2" type="Button" parent="." unique_id=1733226729]
+layout_mode = 0
+offset_left = 597.0
+offset_top = 285.0
+offset_right = 811.0
+offset_bottom = 374.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 40
+text = "No"
+
+[node name="Button3" type="Button" parent="." unique_id=386345675]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 441.0
+offset_right = 431.0
+offset_bottom = 530.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 40
+text = "Cancel"
+
+[node name="Button4" type="Button" parent="." unique_id=1622446357]
+layout_mode = 0
+offset_left = 597.0
+offset_top = 438.0
+offset_right = 811.0
+offset_bottom = 527.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 40
+text = "Bran"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

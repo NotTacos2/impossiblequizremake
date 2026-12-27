@@ -8,7 +8,9 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	if Global.hardcoreunlocked == false:
+		$RichTextLabel2.text = "Normal: 16 questions, normal gameplay.
+Hardcore: You need to complete normal diffculty first, this diffculty is not for the weak."
 
 
 func _on_button_pressed() -> void:
@@ -21,5 +23,7 @@ func _on_button_2_pressed() -> void:
 
 
 func _on_button_3_pressed() -> void:
+	if Global.hardcoreunlocked == false:
+		return
 	Global.diffculty = 1
 	get_tree().change_scene_to_file("res://firstquestion.tscn")

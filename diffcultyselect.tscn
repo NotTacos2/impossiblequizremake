@@ -28,9 +28,9 @@ offset_top = 284.0
 offset_right = 1089.0
 offset_bottom = 606.0
 theme_override_constants/outline_size = 14
-theme_override_font_sizes/normal_font_size = 25
+theme_override_font_sizes/normal_font_size = 23
 text = "Normal: 16 questions, normal gameplay.
-Hardcore: Remix! Questions will be all timed and there will be 32 questions. Be prepared. If you run out of time on a question, it will be a instant game over."
+Hardcore: Remix! Questions will be all timed and there will be 32 questions. Be prepared. If you run out of time on a question, it will be a instant game over. Also no skips."
 
 [node name="Button" type="Button" parent="." unique_id=2036783041]
 layout_mode = 0

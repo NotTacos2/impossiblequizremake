@@ -1,9 +1,16 @@
 extends Control
+@onready var themed_timer: Node2D = $Themedtimer
 
+var timer_end = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	$Label4.visible = false
+	themed_timer.visible = false
+	if Global.diffculty == 1:
+		themed_timer.visible = true
+		await themed_timer.Timer(2.0)
+		timer_end = true
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -12,8 +19,9 @@ func _process(delta: float) -> void:
 	if Global.lives == 0:
 		get_tree().change_scene_to_file("res://gameover.tscn")
 		
-
-
+	if timer_end:
+		Global.lives = 0
+		get_tree().change_scene_to_file("res://gameover.tscn")
 
 func _on_button_2_pressed() -> void: # correct
 	get_tree().change_scene_to_file("res://tenquestion.tscn")

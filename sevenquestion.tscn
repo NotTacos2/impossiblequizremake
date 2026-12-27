@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dc8icgjx3sw3h"]
 
 [ext_resource type="Script" uid="uid://wgao0cah87dp" path="res://sevenquestion.gd" id="1_7myi0"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_pudoq"]
 
 [node name="Sevenquestion" type="Control" unique_id=45999778]
 layout_mode = 3
@@ -153,6 +154,9 @@ theme_override_font_sizes/font_size = 43
 text = " "
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_pudoq")]
+position = Vector2(912, 153)
 
 [connection signal="gui_input" from="Label3" to="." method="_on_label_3_gui_input"]
 [connection signal="mouse_entered" from="Label3" to="." method="_on_label_3_mouse_entered"]

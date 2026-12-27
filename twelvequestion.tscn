@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dsu7c6kiax8yp"]
 
 [ext_resource type="Script" uid="uid://cyoyelbcbxmho" path="res://twelvequestion.gd" id="1_au2x2"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_8rhj3"]
 
 [node name="Twelvequestion" type="Control" unique_id=941791063]
 layout_mode = 3
@@ -105,6 +106,9 @@ offset_bottom = 643.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 35
 text = "Skip?"
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_8rhj3")]
+position = Vector2(1012, 281)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://db401uuqiqvv"]
 
 [ext_resource type="Script" uid="uid://s7ckiw87d313" path="res://ninequestion.gd" id="1_0da1r"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_1et2b"]
 
 [node name="Ninequestion" type="Control" unique_id=481712534]
 layout_mode = 3
@@ -95,6 +96,9 @@ offset_bottom = 512.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 30
 text = "142 Dwarves"
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_1et2b")]
+position = Vector2(1012, 288)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

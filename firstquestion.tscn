@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://0pkdhel0hm41"]
 
 [ext_resource type="Script" uid="uid://d23llm1113ald" path="res://firstquestion.gd" id="1_in3pk"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_a4dag"]
 
 [node name="Firstquestion" type="Control" unique_id=438262134]
 layout_mode = 3
@@ -96,6 +97,9 @@ offset_bottom = 508.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 50
 text = "Four"
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_a4dag")]
+position = Vector2(1038, 290)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

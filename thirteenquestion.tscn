@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cdwcukp6rl24b"]
 
 [ext_resource type="Script" uid="uid://dxf4nl4ssxeop" path="res://thirteenquestion.gd" id="1_3netn"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_kihmc"]
 
 [node name="Thirteenquestion" type="Control" unique_id=708000897]
 layout_mode = 3
@@ -107,6 +108,9 @@ offset_bottom = 488.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 50
 text = "16 * 931"
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_kihmc")]
+position = Vector2(1026, 257)
 
 [connection signal="gui_input" from="Label" to="." method="_on_label_gui_input"]
 [connection signal="mouse_entered" from="Label" to="." method="_on_label_mouse_entered"]

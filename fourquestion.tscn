@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d3mndjcvxb8w"]
 
 [ext_resource type="Script" uid="uid://jcsrej7x4es8" path="res://fourquestion.gd" id="1_pt740"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_mm5ep"]
 
 [node name="Fourquestion" type="Control" unique_id=815689988]
 layout_mode = 3
@@ -100,6 +101,9 @@ theme_override_colors/font_color = Color(0.99999994, 0.03791524, 0.12826127, 1)
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 50
 text = "Out of Order"
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_mm5ep")]
+position = Vector2(1046, 244)
 
 [connection signal="gui_input" from="Label2" to="." method="_on_label_2_gui_input"]
 [connection signal="mouse_entered" from="Label2" to="." method="_on_label_2_mouse_entered"]

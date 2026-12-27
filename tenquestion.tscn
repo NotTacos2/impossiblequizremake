@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bwqeqaw3kxg67"]
 
 [ext_resource type="Script" uid="uid://f2bwu3yeoobi" path="res://tenquestion.gd" id="1_2j8jw"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_j0she"]
 
 [node name="Tenquestion" type="Control" unique_id=266991661]
 layout_mode = 3
@@ -97,6 +98,9 @@ text = "Blip-Blop-Bloop-Banga-O
 langa-Woof, Nubby-Frrph
 120,000 Eckleck-OOO-LOOO-A
 Scap-Babble-De Booble Wwop."
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_j0she")]
+position = Vector2(1025, 276)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

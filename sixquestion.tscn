@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c6iudx6si2aip"]
 
 [ext_resource type="Script" uid="uid://d1rowublqiooc" path="res://sixquestion.gd" id="1_uh1mn"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_7b5rh"]
 
 [node name="Sixquestion" type="Control" unique_id=511879052]
 layout_mode = 3
@@ -94,6 +95,9 @@ offset_bottom = 523.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 30
 text = "An elephant"
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_7b5rh")]
+position = Vector2(1056, 259)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

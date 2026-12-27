@@ -47,6 +47,18 @@ text = "Play again?"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="Label4" type="Label" parent="." unique_id=37359033]
+layout_mode = 0
+offset_left = 452.0
+offset_top = 565.0
+offset_right = 790.0
+offset_bottom = 628.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 20
+text = "(You also have unlocked hardcore!)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="Button" type="Button" parent="." unique_id=1707385277]
 layout_mode = 0
 offset_left = 492.0

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://64nnqos465vp"]
 
 [ext_resource type="Script" uid="uid://co7axxs4066en" path="res://secondquestion.gd" id="1_kvwyf"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_u6l1d"]
 
 [node name="Secondquestion" type="Control" unique_id=770006157]
 layout_mode = 3
@@ -98,6 +99,9 @@ offset_bottom = 392.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 60
 text = "No"
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_u6l1d")]
+position = Vector2(1058, 322)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]

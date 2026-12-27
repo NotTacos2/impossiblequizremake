@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://batfdnuictb7h"]
 
 [ext_resource type="Script" uid="uid://bx0tyhxans8nh" path="res://fivequestion.gd" id="1_66bcf"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_7m5ui"]
 
 [node name="Fivequestion" type="Control" unique_id=1390104191]
 layout_mode = 3
@@ -95,6 +96,9 @@ offset_bottom = 511.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 50
 text = "Pi"
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_7m5ui")]
+position = Vector2(1038, 239)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

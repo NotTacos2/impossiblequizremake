@@ -14,7 +14,7 @@ Hardcore: You need to complete normal diffculty first, this diffculty is not for
 Endless: You need to complete hardcore diffculty first, endless but kills you more than hardcore."
 	if Global.hardcoreunlocked == true && Global.endlessunlocked == false:
 		$RichTextLabel2.text = "Normal: 16 questions, normal gameplay.
-Hardcore: You need to complete normal diffculty first, this diffculty is not for the weak.
+Hardcore: Remix! Questions will be all timed and there will be 24 questions. Be prepared. If you run out of time on a question, it will be a instant game over. Also no skips.
 Endless: You need to complete hardcore diffculty first, endless but kills you more than hardcore."
 
 

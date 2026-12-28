@@ -26,11 +26,12 @@ layout_mode = 0
 offset_left = 760.0
 offset_top = 202.0
 offset_right = 1100.0
-offset_bottom = 524.0
+offset_bottom = 605.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/normal_font_size = 23
 text = "Normal: 16 questions, normal gameplay.
-Hardcore: Remix! Questions will be all timed and there will be 24 questions. Be prepared. If you run out of time on a question, it will be a instant game over. Also no skips."
+Hardcore: Remix! Questions will be all timed and there will be 24 questions. Be prepared. If you run out of time on a question, it will be a instant game over. Also no skips.
+Endless: endless amount of questions with high scores, but shorter than hardcore. Good luck with this one."
 
 [node name="Button" type="Button" parent="." unique_id=2036783041]
 layout_mode = 0
@@ -60,6 +61,17 @@ theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 48
 text = "Hardcore"
 
+[node name="Button4" type="Button" parent="." unique_id=786301378]
+layout_mode = 0
+offset_left = 430.0
+offset_top = 481.0
+offset_right = 659.0
+offset_bottom = 594.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 48
+text = "Endless"
+
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
 [connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

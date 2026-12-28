@@ -7,6 +7,10 @@ func _ready() -> void:
 	if Global.hardcoreunlocked == false:
 		$Label4.visible = true
 		Global.hardcoreunlocked = true
+	if Global.diffculty == 1 && Global.endlessunlocked == false:
+		$Label4.visible = true
+		$Label4.text = "(You also have unlocked endless!)"
+		Global.endlessunlocked = true
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

@@ -37,3 +37,5 @@ func _on_button_3_pressed() -> void:
 func _on_button_4_pressed() -> void:
 	if Global.endlessunlocked == false:
 		return
+	Global.diffculty = 2
+	Global.pickrandomlevel()

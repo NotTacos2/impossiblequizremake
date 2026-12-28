@@ -11,6 +11,10 @@ func _ready() -> void:
 		themed_timer.visible = true
 		await themed_timer.Timer(2.0)
 		timer_end = true
+	if Global.diffculty == 2:
+		themed_timer.visible = true
+		await themed_timer.Timer(1.8)
+		timer_end = true
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -50,4 +54,7 @@ func _on_label_2_mouse_exited() -> void:
 func _on_label_2_gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-			get_tree().change_scene_to_file("res://fivequestion.tscn")
+			if Global.diffculty == 2:
+				Global.pickrandomlevel()
+			else:
+				get_tree().change_scene_to_file("res://fivequestion.tscn")

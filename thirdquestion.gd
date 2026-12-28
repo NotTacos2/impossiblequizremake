@@ -11,6 +11,10 @@ func _ready() -> void:
 		themed_timer.visible = true
 		await themed_timer.Timer(2.0)
 		timer_end = true
+	if Global.diffculty == 2:
+		themed_timer.visible = true
+		await themed_timer.Timer(1.8)
+		timer_end = true
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -23,7 +27,10 @@ func _process(delta: float) -> void:
 		get_tree().change_scene_to_file("res://gameover.tscn")
 
 func _on_button_pressed() -> void: # correct
-	get_tree().change_scene_to_file("res://fourquestion.tscn")
+	if Global.diffculty == 2:
+		Global.pickrandomlevel()
+	else:
+		get_tree().change_scene_to_file("res://fourquestion.tscn")
 
 func _on_button_2_pressed() -> void:
 	Global.lives -= 1

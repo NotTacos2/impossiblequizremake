@@ -6,8 +6,12 @@ var timer_end = false
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	$Label3.visible = false
-	await themed_timer.Timer(2.0)
-	timer_end = true
+	if Global.diffculty == 1:
+		await themed_timer.Timer(2.0)
+		timer_end = true
+	if Global.diffculty == 2:
+		await themed_timer.Timer(1.8)
+		timer_end = true
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -20,7 +24,10 @@ func _process(delta: float) -> void:
 	
 
 func _on_button_2_pressed() -> void:
-	get_tree().change_scene_to_file("res://finished.tscn")
+	if Global.diffculty == 2:
+		Global.pickrandomlevel()
+	else:
+		get_tree().change_scene_to_file("res://finished.tscn")
 
 
 func _on_button_pressed() -> void:

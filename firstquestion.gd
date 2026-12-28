@@ -11,6 +11,10 @@ func _ready() -> void:
 		themed_timer.visible = true
 		await themed_timer.Timer(2.0)
 		timer_end = true
+	if Global.diffculty == 2:
+		themed_timer.visible = true
+		await themed_timer.Timer(1.8)
+		timer_end = true
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -37,4 +41,7 @@ func _on_button_3_pressed() -> void:
 	$Label4.visible = true
 
 func _on_button_4_pressed() -> void:
-	get_tree().change_scene_to_file("res://secondquestion.tscn")
+	if Global.diffculty == 2:
+		Global.pickrandomlevel()
+	else:
+		get_tree().change_scene_to_file("res://secondquestion.tscn")

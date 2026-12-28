@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://bpxp3kvi4nlvl"]
+
+[ext_resource type="Script" uid="uid://c4oikbwhvtxhr" path="res://twentyfourquestion.gd" id="1_2pp68"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_jg7g3"]
+
+[node name="Twentyfourquestion" type="Control" unique_id=719512890]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2pp68")
+
+[node name="Label" type="Label" parent="." unique_id=42351590]
+layout_mode = 0
+offset_right = 149.0
+offset_bottom = 139.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "24."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=278108495]
+layout_mode = 0
+offset_left = 913.0
+offset_top = 543.0
+offset_right = 1144.0
+offset_bottom = 637.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 45
+text = "Lives: "
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1202839949]
+layout_mode = 0
+offset_left = 343.0
+offset_top = 74.0
+offset_right = 847.0
+offset_bottom = 137.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 45
+text = "Mary Rose sat on a pin."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=647974102]
+layout_mode = 0
+offset_left = 965.0
+offset_top = 111.0
+offset_right = 1081.0
+offset_bottom = 146.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 25
+text = "Incorrect!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_jg7g3")]
+position = Vector2(1021, 216)
+
+[node name="Button" type="Button" parent="." unique_id=2013237735]
+layout_mode = 0
+offset_left = 209.0
+offset_top = 223.0
+offset_right = 441.0
+offset_bottom = 319.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 45
+text = "O rly?"
+
+[node name="Button2" type="Button" parent="." unique_id=1272862980]
+layout_mode = 0
+offset_left = 610.0
+offset_top = 224.0
+offset_right = 842.0
+offset_bottom = 320.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 40
+text = "Mary rose"
+
+[node name="Button3" type="Button" parent="." unique_id=461362519]
+layout_mode = 0
+offset_left = 202.0
+offset_top = 399.0
+offset_right = 434.0
+offset_bottom = 495.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 40
+text = "Burst her
+ piles"
+
+[node name="Button4" type="Button" parent="." unique_id=616673337]
+layout_mode = 0
+offset_left = 611.0
+offset_top = 409.0
+offset_right = 843.0
+offset_bottom = 514.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 30
+text = "Ahahahahaha!"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

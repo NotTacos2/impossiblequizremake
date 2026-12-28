@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://cfxnc6o7fvpn4"]
+
+[ext_resource type="Script" uid="uid://lj5weh8lyp6l" path="res://twentyquestion.gd" id="1_bkdua"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_6pxtq"]
+
+[node name="Twentyquestion" type="Control" unique_id=453661868]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bkdua")
+
+[node name="Label" type="Label" parent="." unique_id=259676319]
+layout_mode = 0
+offset_right = 143.0
+offset_bottom = 132.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "20."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=447461779]
+layout_mode = 0
+offset_left = 906.0
+offset_top = 539.0
+offset_right = 1140.0
+offset_bottom = 638.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "Lives: "
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1224489778]
+layout_mode = 0
+offset_left = 249.0
+offset_top = 98.0
+offset_right = 892.0
+offset_bottom = 167.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "What flavour is cupboard?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=1545538762]
+layout_mode = 0
+offset_left = 967.0
+offset_top = 122.0
+offset_right = 1088.0
+offset_bottom = 158.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 26
+text = "Incorrect!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_6pxtq")]
+position = Vector2(1022, 227)
+
+[node name="Button" type="Button" parent="." unique_id=626523644]
+layout_mode = 0
+offset_left = 167.0
+offset_top = 249.0
+offset_right = 417.0
+offset_bottom = 350.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "Honey"
+
+[node name="Button4" type="Button" parent="." unique_id=258705736]
+layout_mode = 0
+offset_left = 575.0
+offset_top = 419.0
+offset_right = 825.0
+offset_bottom = 520.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "Talc"
+
+[node name="Button2" type="Button" parent="." unique_id=902301187]
+layout_mode = 0
+offset_left = 568.0
+offset_top = 258.0
+offset_right = 818.0
+offset_bottom = 364.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 35
+text = "Pork 
+Scratchings"
+
+[node name="Button3" type="Button" parent="." unique_id=1407003514]
+layout_mode = 0
+offset_left = 169.0
+offset_top = 412.0
+offset_right = 419.0
+offset_bottom = 518.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 35
+text = "Egg
+Mayonnaise"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]

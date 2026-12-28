@@ -14,23 +14,23 @@ script = ExtResource("1_ayog3")
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=256517990]
 layout_mode = 0
 offset_left = 325.0
-offset_top = 163.0
+offset_top = 84.0
 offset_right = 836.0
-offset_bottom = 250.0
+offset_bottom = 171.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/normal_font_size = 50
 text = "Select your diffculty:"
 
 [node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1716506046]
 layout_mode = 0
-offset_left = 754.0
-offset_top = 284.0
-offset_right = 1089.0
-offset_bottom = 606.0
+offset_left = 760.0
+offset_top = 202.0
+offset_right = 1100.0
+offset_bottom = 524.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/normal_font_size = 23
 text = "Normal: 16 questions, normal gameplay.
-Hardcore: Remix! Questions will be all timed and there will be 32 questions. Be prepared. If you run out of time on a question, it will be a instant game over. Also no skips."
+Hardcore: Remix! Questions will be all timed and there will be 24 questions. Be prepared. If you run out of time on a question, it will be a instant game over. Also no skips."
 
 [node name="Button" type="Button" parent="." unique_id=2036783041]
 layout_mode = 0
@@ -42,20 +42,20 @@ text = "Go Back"
 
 [node name="Button2" type="Button" parent="." unique_id=980295204]
 layout_mode = 0
-offset_left = 434.0
-offset_top = 303.0
-offset_right = 663.0
-offset_bottom = 416.0
+offset_left = 436.0
+offset_top = 191.0
+offset_right = 665.0
+offset_bottom = 304.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 48
 text = "Normal"
 
 [node name="Button3" type="Button" parent="." unique_id=888984026]
 layout_mode = 0
-offset_left = 434.0
-offset_top = 457.0
-offset_right = 663.0
-offset_bottom = 570.0
+offset_left = 432.0
+offset_top = 332.0
+offset_right = 661.0
+offset_bottom = 445.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 48
 text = "Hardcore"

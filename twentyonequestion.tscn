@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://bc13nxjqu5kp8"]
+
+[ext_resource type="Script" uid="uid://16jb8ftxfmbn" path="res://twentyonequestion.gd" id="1_daa28"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_bqgbj"]
+
+[node name="Twentyonequestion" type="Control" unique_id=445768017]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_daa28")
+
+[node name="Label" type="Label" parent="." unique_id=2026348667]
+layout_mode = 0
+offset_right = 121.0
+offset_bottom = 118.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 48
+text = "21."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=1816885793]
+layout_mode = 0
+offset_left = 947.0
+offset_top = 114.0
+offset_right = 1077.0
+offset_bottom = 153.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 28
+text = "Incorrect!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=864421845]
+layout_mode = 0
+offset_left = 903.0
+offset_top = 530.0
+offset_right = 1128.0
+offset_bottom = 636.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 48
+text = "Lives: "
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1095419891]
+layout_mode = 0
+offset_left = 355.0
+offset_top = 21.0
+offset_right = 476.0
+offset_bottom = 139.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 48
+text = "What are the main
+ingredients of
+shampoo?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_bqgbj")]
+position = Vector2(1010, 219)
+
+[node name="Button" type="Button" parent="." unique_id=1069037079]
+layout_mode = 0
+offset_left = 197.0
+offset_top = 288.0
+offset_right = 420.0
+offset_bottom = 379.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 35
+text = "Cricket Crap"
+
+[node name="Button2" type="Button" parent="." unique_id=27993708]
+layout_mode = 0
+offset_left = 603.0
+offset_top = 291.0
+offset_right = 826.0
+offset_bottom = 382.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 25
+text = "Babycham and
+human faeces"
+
+[node name="Button3" type="Button" parent="." unique_id=1559626324]
+layout_mode = 0
+offset_left = 189.0
+offset_top = 418.0
+offset_right = 412.0
+offset_bottom = 509.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 25
+text = "Rocks and
+sausages"
+
+[node name="Button4" type="Button" parent="." unique_id=580788504]
+layout_mode = 0
+offset_left = 600.0
+offset_top = 425.0
+offset_right = 823.0
+offset_bottom = 516.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 25
+text = "Cats and
+whelks"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

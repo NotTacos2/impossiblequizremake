@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://8igo0ma7pig1"]
+
+[ext_resource type="Script" uid="uid://bgnxywsdg1ifs" path="res://twentythreequestion.gd" id="1_xkh1y"]
+[ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_ugelj"]
+
+[node name="Twentythreequestion" type="Control" unique_id=1111311264]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xkh1y")
+
+[node name="Label" type="Label" parent="." unique_id=363114342]
+layout_mode = 0
+offset_right = 131.0
+offset_bottom = 126.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "23."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=425544049]
+layout_mode = 0
+offset_left = 922.0
+offset_top = 539.0
+offset_right = 1134.0
+offset_bottom = 635.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 45
+text = "Lives: "
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1365631871]
+layout_mode = 0
+offset_left = 258.0
+offset_top = 65.0
+offset_right = 897.0
+offset_bottom = 130.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 40
+text = "Can you get this question wrong?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=1313050663]
+layout_mode = 0
+offset_left = 971.0
+offset_top = 132.0
+offset_right = 1087.0
+offset_bottom = 167.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 25
+text = "Incorrect!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_ugelj")]
+position = Vector2(1031, 230)
+
+[node name="Button" type="Button" parent="." unique_id=363398596]
+layout_mode = 0
+offset_left = 188.0
+offset_top = 247.0
+offset_right = 412.0
+offset_bottom = 338.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "No"
+
+[node name="Button2" type="Button" parent="." unique_id=1827222301]
+layout_mode = 0
+offset_left = 584.0
+offset_top = 246.0
+offset_right = 808.0
+offset_bottom = 337.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "Nope"
+
+[node name="Button3" type="Button" parent="." unique_id=408394900]
+layout_mode = 0
+offset_left = 178.0
+offset_top = 425.0
+offset_right = 402.0
+offset_bottom = 516.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 50
+text = "No way"
+
+[node name="Button4" type="Button" parent="." unique_id=1046872766]
+layout_mode = 0
+offset_left = 574.0
+offset_top = 418.0
+offset_right = 798.0
+offset_bottom = 524.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 35
+text = "Of course
+not"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

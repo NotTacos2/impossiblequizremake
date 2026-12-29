@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://lj5weh8lyp6l" path="res://twentyquestion.gd" id="1_bkdua"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_6pxtq"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_6pxtq"]
 
 [node name="Twentyquestion" type="Control" unique_id=453661868]
 layout_mode = 3
@@ -101,6 +102,9 @@ theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 35
 text = "Egg
 Mayonnaise"
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_6pxtq")]
+position = Vector2(998, 467)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

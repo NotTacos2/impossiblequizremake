@@ -1,5 +1,7 @@
 extends Control
 @onready var themed_timer: Node2D = $Themedtimer
+@onready var endless_score: Node2D = $Endlessscore
+
 var canclickbutton = false
 
 var timer_end = false
@@ -7,6 +9,7 @@ var timer_end = false
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	$Label4.visible = false
+	endless_score.visible = false
 	if Global.skip == false:
 		$Button5.visible = false
 	await themed_timer.Timer(0.5)
@@ -25,7 +28,7 @@ func _ready() -> void:
 		await themed_timer.Timer(1.0)
 		timer_end = true
 	if Global.diffculty == 2:
-		themed_timer.visible = true
+		endless_score.visible = true
 		await themed_timer.Timer(0.8)
 		timer_end = true
 
@@ -34,11 +37,14 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	$Label3.text = "Lives: " + str(Global.lives)
 	if Global.lives == 0:
+		if Global.diffculty == 2:
+			if Global.endlessscore > Global.endlesshighscore:
+				Global.endlesshighscore = Global.endlessscore
+				Global.endlessscore = 0
 		get_tree().change_scene_to_file("res://gameover.tscn")
 		
 	if timer_end:
 		Global.lives = 0
-		get_tree().change_scene_to_file("res://gameover.tscn")
 
 
 func _on_button_pressed() -> void: # correct
@@ -47,6 +53,7 @@ func _on_button_pressed() -> void: # correct
 		$Label4.visible = true
 		return
 	if Global.diffculty == 2:
+		Global.endlessscore += 1
 		Global.pickrandomlevel()
 	else:
 		get_tree().change_scene_to_file("res://sixteenquestion.tscn")

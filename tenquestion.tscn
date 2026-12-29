@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://f2bwu3yeoobi" path="res://tenquestion.gd" id="1_2j8jw"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_j0she"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_8qvel"]
 
 [node name="Tenquestion" type="Control" unique_id=266991661]
 layout_mode = 3
@@ -101,6 +102,9 @@ Scap-Babble-De Booble Wwop."
 
 [node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_j0she")]
 position = Vector2(1025, 276)
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_8qvel")]
+position = Vector2(1008, 564)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

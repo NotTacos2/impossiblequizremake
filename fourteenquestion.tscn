@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ba5r88c683ocn" path="res://fourteenquestion.gd" id="1_3nf2m"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_ax437"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_d644n"]
 
 [node name="Fourteenquestion" type="Control" unique_id=656389277]
 layout_mode = 3
@@ -108,6 +109,9 @@ text = "No Seal!"
 
 [node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_ax437")]
 position = Vector2(1027, 273)
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_d644n")]
+position = Vector2(1014, 502)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]

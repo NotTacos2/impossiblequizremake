@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://xouy4nypklhg" path="res://twentytwoquestion.gd" id="1_bxcjx"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_rci15"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_o563m"]
 
 [node name="Twentytwoquestion" type="Control" unique_id=312381617]
 layout_mode = 3
@@ -99,6 +100,9 @@ offset_bottom = 538.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 40
 text = "Jason"
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_o563m")]
+position = Vector2(1006, 482)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

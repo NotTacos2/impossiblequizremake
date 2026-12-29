@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cn8xmxytai8jy" path="res://fifteenquestion.gd" id="1_2dm5a"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_yhlmn"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_yhlmn"]
 
 [node name="Fifteenquestion" type="Control" unique_id=1632947173]
 layout_mode = 3
@@ -109,6 +110,9 @@ offset_bottom = 511.0
 theme_override_colors/font_color = Color(1, 0, 0.078431375, 1)
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 50
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_yhlmn")]
+position = Vector2(1039, 499)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button5" to="." method="_on_button_5_pressed"]

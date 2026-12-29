@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://byenabkefokjc" path="res://nineteenquestion.gd" id="1_i130i"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_hvqap"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_hvqap"]
 
 [node name="Nineteenquestion" type="Control" unique_id=2005253199]
 layout_mode = 3
@@ -99,6 +100,9 @@ offset_bottom = 550.0
 theme_override_constants/outline_size = 16
 theme_override_font_sizes/font_size = 45
 text = "Go to 18"
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_hvqap")]
+position = Vector2(1061, 476)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

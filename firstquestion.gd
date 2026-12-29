@@ -1,5 +1,6 @@
 extends Control
 @onready var themed_timer: Node2D = $Themedtimer
+@onready var endless_score: Node2D = $Endlessscore
 
 var timer_end = false
 
@@ -7,26 +8,31 @@ var timer_end = false
 func _ready() -> void:
 	$Label4.visible = false
 	themed_timer.visible = false
+	endless_score.visible = false
 	if Global.diffculty == 1:
 		themed_timer.visible = true
 		await themed_timer.Timer(2.0)
 		timer_end = true
 	if Global.diffculty == 2:
 		themed_timer.visible = true
+		endless_score.visible = true
 		await themed_timer.Timer(1.8)
 		timer_end = true
+	
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	$Label3.text = "Lives: " + str(Global.lives)
 	if Global.lives == 0:
+		if Global.diffculty == 2:
+			if Global.endlessscore > Global.endlesshighscore:
+				Global.endlesshighscore = Global.endlessscore
+				Global.endlessscore = 0
 		get_tree().change_scene_to_file("res://gameover.tscn")
 		
 	if timer_end:
 		Global.lives = 0
-		get_tree().change_scene_to_file("res://gameover.tscn")
-
 
 func _on_button_pressed() -> void:
 	Global.lives -= 1
@@ -43,5 +49,6 @@ func _on_button_3_pressed() -> void:
 func _on_button_4_pressed() -> void:
 	if Global.diffculty == 2:
 		Global.pickrandomlevel()
+		Global.endlessscore += 1
 	else:
 		get_tree().change_scene_to_file("res://secondquestion.tscn")

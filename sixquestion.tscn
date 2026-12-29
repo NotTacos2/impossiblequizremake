@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d1rowublqiooc" path="res://sixquestion.gd" id="1_uh1mn"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_7b5rh"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_tu4xd"]
 
 [node name="Sixquestion" type="Control" unique_id=511879052]
 layout_mode = 3
@@ -98,6 +99,9 @@ text = "An elephant"
 
 [node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_7b5rh")]
 position = Vector2(1056, 259)
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_tu4xd")]
+position = Vector2(1036, 540)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dxf4nl4ssxeop" path="res://thirteenquestion.gd" id="1_3netn"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_kihmc"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_12b8g"]
 
 [node name="Thirteenquestion" type="Control" unique_id=708000897]
 layout_mode = 3
@@ -111,6 +112,9 @@ text = "16 * 931"
 
 [node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_kihmc")]
 position = Vector2(1026, 257)
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_12b8g")]
+position = Vector2(1015, 468)
 
 [connection signal="gui_input" from="Label" to="." method="_on_label_gui_input"]
 [connection signal="mouse_entered" from="Label" to="." method="_on_label_mouse_entered"]

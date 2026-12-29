@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d382j4ph214dq" path="res://eightquestion.gd" id="1_ynyam"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_yevmq"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_6r6s1"]
 
 [node name="Eightquestion" type="Control" unique_id=1082427006]
 layout_mode = 3
@@ -103,6 +104,9 @@ text = ":)"
 
 [node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_yevmq")]
 position = Vector2(1012, 147)
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_6r6s1")]
+position = Vector2(1044, 582)
 
 [connection signal="mouse_entered" from="Label4" to="." method="_on_label_4_mouse_entered"]
 [connection signal="mouse_entered" from="Label7" to="." method="_on_label_7_mouse_entered"]

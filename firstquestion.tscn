@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d23llm1113ald" path="res://firstquestion.gd" id="1_in3pk"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_a4dag"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_i2dev"]
 
 [node name="Firstquestion" type="Control" unique_id=438262134]
 layout_mode = 3
@@ -100,6 +101,9 @@ text = "Four"
 
 [node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_a4dag")]
 position = Vector2(1038, 290)
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_i2dev")]
+position = Vector2(1016, 594)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://co7axxs4066en" path="res://secondquestion.gd" id="1_kvwyf"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_u6l1d"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_macp3"]
 
 [node name="Secondquestion" type="Control" unique_id=770006157]
 layout_mode = 3
@@ -102,6 +103,9 @@ text = "No"
 
 [node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_u6l1d")]
 position = Vector2(1058, 322)
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_macp3")]
+position = Vector2(1015, 560)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]

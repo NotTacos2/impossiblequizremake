@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c48soir5k602e"]
+
+[ext_resource type="Script" uid="uid://chwc0jry53tb6" path="res://endlessscore.gd" id="1_wcup4"]
+
+[node name="Endlessscore" type="Node2D" unique_id=794398155]
+script = ExtResource("1_wcup4")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1038829540]
+offset_right = 262.0
+offset_bottom = 102.0
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/normal_font_size = 30

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ctlr7in1veagu" path="res://eightteenquestion.gd" id="1_jug6o"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_iv2h8"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_iv2h8"]
 
 [node name="Eightteenquestion" type="Control" unique_id=731003724]
 layout_mode = 3
@@ -99,6 +100,9 @@ offset_bottom = 504.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 40
 text = "Cillit Bang"
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_iv2h8")]
+position = Vector2(991, 493)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

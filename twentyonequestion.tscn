@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://16jb8ftxfmbn" path="res://twentyonequestion.gd" id="1_daa28"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_bqgbj"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_weng8"]
 
 [node name="Twentyonequestion" type="Control" unique_id=445768017]
 layout_mode = 3
@@ -104,6 +105,9 @@ theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 25
 text = "Cats and
 whelks"
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_weng8")]
+position = Vector2(995, 478)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

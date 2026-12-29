@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://nec3wixd587n" path="res://thirdquestion.gd" id="1_smvvd"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_vqa2o"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_w1ucd"]
 
 [node name="Thirdquestion" type="Control" unique_id=22934371]
 layout_mode = 3
@@ -101,6 +102,9 @@ text = "Tennis Elbow"
 
 [node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_vqa2o")]
 position = Vector2(1058, 261)
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_w1ucd")]
+position = Vector2(1062, 559)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

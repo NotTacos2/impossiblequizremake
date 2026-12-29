@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c73n7dw2cpgmv" path="res://elevenquestion.gd" id="1_xaik4"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_7gaij"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_f4ihq"]
 
 [node name="Elevenquestion" type="Control" unique_id=1284822403]
 layout_mode = 3
@@ -110,6 +111,9 @@ text = "Skip?"
 
 [node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_7gaij")]
 position = Vector2(1022, 306)
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_f4ihq")]
+position = Vector2(1013, 564)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

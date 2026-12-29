@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bplr8pn7xbu26" path="res://seventeenquestion.gd" id="1_asoqq"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_5yplc"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_5yplc"]
 
 [node name="Seventeenquestion" type="Control" unique_id=1271307592]
 layout_mode = 3
@@ -97,6 +98,9 @@ offset_bottom = 527.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 40
 text = "Bran"
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_5yplc")]
+position = Vector2(985, 494)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

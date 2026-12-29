@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c4oikbwhvtxhr" path="res://twentyfourquestion.gd" id="1_2pp68"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_jg7g3"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_jg7g3"]
 
 [node name="Twentyfourquestion" type="Control" unique_id=719512890]
 layout_mode = 3
@@ -100,6 +101,9 @@ offset_bottom = 514.0
 theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 30
 text = "Ahahahahaha!"
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_jg7g3")]
+position = Vector2(998, 485)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://jcsrej7x4es8" path="res://fourquestion.gd" id="1_pt740"]
 [ext_resource type="PackedScene" uid="uid://bxuumcyt8ycmf" path="res://themedtimer.tscn" id="2_mm5ep"]
+[ext_resource type="PackedScene" uid="uid://c48soir5k602e" path="res://endlessscore.tscn" id="3_g4irf"]
 
 [node name="Fourquestion" type="Control" unique_id=815689988]
 layout_mode = 3
@@ -104,6 +105,9 @@ text = "Out of Order"
 
 [node name="Themedtimer" parent="." unique_id=1167116673 instance=ExtResource("2_mm5ep")]
 position = Vector2(1046, 244)
+
+[node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_g4irf")]
+position = Vector2(1042, 544)
 
 [connection signal="gui_input" from="Label2" to="." method="_on_label_2_gui_input"]
 [connection signal="mouse_entered" from="Label2" to="." method="_on_label_2_mouse_entered"]

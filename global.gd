@@ -4,7 +4,7 @@ var lives = 3
 var skip = false
 var diffculty = 0
 var hardcoreunlocked = false
-var endlessunlocked = true
+var endlessunlocked = false
 var endlessscore = 0
 var endlesshighscore = 0
 

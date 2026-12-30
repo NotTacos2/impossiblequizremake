@@ -10,6 +10,8 @@ var timer_end = false
 func _ready() -> void:
 	$Label4.visible = false
 	endless_score.visible = false
+	if Global.diffculty == 2:
+		endless_score.visible = true
 	if Global.skip == false:
 		$Button5.visible = false
 	await themed_timer.Timer(0.5)
@@ -28,7 +30,6 @@ func _ready() -> void:
 		await themed_timer.Timer(1.0)
 		timer_end = true
 	if Global.diffculty == 2:
-		endless_score.visible = true
 		await themed_timer.Timer(0.8)
 		timer_end = true
 
@@ -37,10 +38,6 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	$Label3.text = "Lives: " + str(Global.lives)
 	if Global.lives == 0:
-		if Global.diffculty == 2:
-			if Global.endlessscore > Global.endlesshighscore:
-				Global.endlesshighscore = Global.endlessscore
-				Global.endlessscore = 0
 		get_tree().change_scene_to_file("res://gameover.tscn")
 		
 	if timer_end:

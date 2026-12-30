@@ -102,7 +102,7 @@ theme_override_font_sizes/font_size = 45
 text = "Go to 18"
 
 [node name="Endlessscore" parent="." unique_id=794398155 instance=ExtResource("3_hvqap")]
-position = Vector2(1061, 476)
+position = Vector2(1035, 493)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

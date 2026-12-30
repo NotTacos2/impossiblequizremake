@@ -20,10 +20,6 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	$Label2.text = "Lives: " + str(Global.lives)
 	if Global.lives == 0:
-		if Global.diffculty == 2:
-			if Global.endlessscore > Global.endlesshighscore:
-				Global.endlesshighscore = Global.endlessscore
-				Global.endlessscore = 0
 		get_tree().change_scene_to_file("res://gameover.tscn")
 		
 	if timer_end:

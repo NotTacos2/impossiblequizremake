@@ -9,4 +9,4 @@ script = ExtResource("1_wcup4")
 offset_right = 262.0
 offset_bottom = 102.0
 theme_override_constants/outline_size = 14
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 25
